@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<robot name="kevinbot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="$(find kevinbot_description)/urdf/kevinbot_base.xacro" />
+    <xacro:include filename="$(find kevinbot_description)/urdf/kevinbot_sensors.xacro" />
+    <xacro:include filename="$(find kevinbot_description)/urdf/kevinbot_gazebo.xacro" />
+    <xacro:include filename="$(find kevinbot_description)/urdf/kevinbot_ros2control.xacro" />
+
+
+
+</robot>
